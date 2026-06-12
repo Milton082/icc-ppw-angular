@@ -6,10 +6,15 @@
     "outDir": "./out-tsc/app",
     "types": []
   },
+<<<<<<< HEAD
   "include": [
     "src/**/*.ts"
   ],
   "exclude": [
     "src/**/*.spec.ts"
   ]
+=======
+  "include": ["src/**/*.ts"],
+  "exclude": ["src/**/*.spec.ts"]
+>>>>>>> d011b46c453c848cea850b1281ed21960dc40341
 }

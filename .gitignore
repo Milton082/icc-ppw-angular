@@ -42,3 +42,11 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+<<<<<<< HEAD
+=======
+
+# Firebase
+.firebase
+*-debug.log
+.runtimeconfig.json
+>>>>>>> d011b46c453c848cea850b1281ed21960dc40341

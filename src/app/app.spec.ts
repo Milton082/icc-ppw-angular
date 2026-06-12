@@ -18,6 +18,10 @@ describe('App', () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
+<<<<<<< HEAD
     expect(compiled.querySelector('h1')?.textContent).toContain('Hello, ppw-angular-21');
+=======
+    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, pp-angular-practica');
+>>>>>>> d011b46c453c848cea850b1281ed21960dc40341
   });
 });
